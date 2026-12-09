@@ -23,6 +23,8 @@ namespace Bloxstrap.Models.Persistable
         public string? SelectedCustomTheme { get; set; } = null;
         public WebEnvironment WebEnvironment { get; set; } = WebEnvironment.Production;
         public bool ShowNewsfeed { get; set; } = true;
+        public string? LastAccountId { get; set; }
+        public bool MultiInstanceEnabled { get; set; } = true;
 
         // integration configuration
         public bool EnableActivityTracking { get; set; } = true;
